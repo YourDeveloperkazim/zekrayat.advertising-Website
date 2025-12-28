@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zekrayat Advertising | Contact</title>
+
+   <link rel="icon" type="image/png" href="./assets/fevicon/android-chrome-512x512.png">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./dist/css/style.css" />
+  </head>
+  <body>
+    <!-- Scroll indikator -->
+    <div id="scroll-indicator">
+      <svg width="50" height="50" viewBox="0 0 100 100">
+        <circle
+          cx="50"
+          cy="50"
+          r="45"
+          stroke="#767676"
+          stroke-width="5"
+          fill="none"
+        />
+        <circle
+          id="progress-circle"
+          cx="50"
+          cy="50"
+          r="45"
+          stroke="#c4fb6d"
+          stroke-width="5"
+          fill="none"
+          stroke-dasharray="283"
+          stroke-dashoffset="283"
+        />
+        <image
+          href="./assets/icons/arrowUp.png"
+          x="30"
+          y="30"
+          height="40px"
+          width="40px"
+        />
+      </svg>
+    </div>
+
+     <!-- Header -->
+    <header class="navbar navbar-expand-lg bg-primary-custom">
+      <div class="container">
+        <a
+          data-aos="fade-right"
+          class="navbar-brand text-white ms-2 pt-0"
+          href="#"
+        >
+          <img src="./assets/CompanyImages/Logo/ZA_White.png" style="width: 180px" alt="" />
+        </a>
+
+        <!-- Button Burger Menu -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas-background"></div>
+
+        <!-- Sidebar for mobile -->
+        <nav class="offcanvas-menu" id="navbarNav">
+          <div class="offcanvas-header border-0">
+            <!-- <h5 class="offcanvas-title text-black">Title</h5> -->
+            
+            <button type="button" class="btn-close" aria-label="Close"></button>
+          </div>
+          <ul class="navbar-nav mx-3">
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link font-krona-one text-uppercase text-white"
+                style="font-size: 12px"
+                href="index.html"
+              >
+                Home
+              </a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link font-krona-one text-uppercase text-white"
+                style="font-size: 12px"
+                href="About.html"
+              >
+                About
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link font-krona-one text-uppercase text-white"
+                style="font-size: 12px"
+                href="Services.html"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link font-krona-one text-uppercase text-white"
+                style="font-size: 12px"
+                href="Contact.html"
+                >contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Navbar for large screens -->
+        <nav class="d-none d-lg-block py-3 transition-fade-down">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown" style="z-index: 100">
+              <a
+                class="nav-link d-flex align-items-center gap-3 text-white font-krona-one text-uppercase me-4"
+                href="index.html"
+                id="navbarDropdownLg"
+                role="button"
+                aria-expanded="false"
+                style="font-size: 12px"
+              >
+                <p class="mb-0">Home</p>
+              </a>
+            </li>
+            <li class="nav-item dropdown" style="z-index: 100">
+              <a
+                class="nav-link d-flex align-items-center gap-3 text-white font-krona-one text-uppercase me-4"
+                href="About.html"
+                id="navbarDropdownLg"
+                role="button"
+                aria-expanded="false"
+                style="font-size: 12px"
+              >
+                <p class="mb-0">About</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-white font-krona-one text-uppercase me-4"
+                style="font-size: 12px"
+                href="Services.html"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-white font-krona-one text-uppercase"
+                style="font-size: 12px"
+                href="Contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="container-fluid" style="z-index: 1">
+      <!-- Map Section -->
+      <div class="row">
+        <div class="col-12">
+          <div
+            class="map-container"
+            style="
+              position: relative;
+              padding-bottom: 30%;
+              height: 0;
+              overflow: hidden;
+            "
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.9850683677187!2d55.37808447505701!3d25.271087728704458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69020ec34f7d%3A0x40fa3fc71782820a!2sZekrayat%20Advertising!5e0!3m2!1sen!2sin!4v1766606057512!5m2!1sen!2sin"
+              width="600"
+              height="450"
+              style="
+                border: 0;
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+              "
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-secondary-opacity-custom">
+      <div class="container custom-padding">
+        <!-- Contact Section -->
+        <div class="row">
+          <!-- Contact Information -->
+          <div class="col-lg-6 mb-4 padding-right-c">
+            <h1
+              data-aos="fade-up"
+              class="h-text font-krona-one text-uppercase mb-3"
+            >
+              Contact Us
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="200">
+              Better yet, see us in person! <br/>
+              We love our customers, so feel free to visit during normal business hours
+            </p>
+          </div>
+          <!-- Office Information -->
+          <div class="col-lg-3 mb-4">
+            <h6 data-aos="fade-up" class="text-uppercase mb-2 font-krona-one">
+              Office
+            </h6>
+            <p data-aos="fade-up" data-aos-delay="200">
+              Al Rubaya Building-5th Street <br/>3rd floor 322 Dubai <br/>United Arab Emirates.
+
+            </p>
+            <h6
+              data-aos="fade-up"
+              class="text-uppercase mt-4 mb-2 font-krona-one"
+            >
+              Work Hours
+            </h6>
+            <p data-aos="fade-up" data-aos-delay="200">
+              Monday – Friday <br/> (09:00 am to 06:00 pm) <br />
+              Saturday & Sunday – Closed
+            </p>
+          </div>
+          <!-- Connect Information -->
+          <div class="col-lg-3 mb-4">
+            <h6 data-aos="fade-up" class="text-uppercase mb-2 font-krona-one">
+              Connect
+            </h6>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="d-flex align-items-center gap-3"
+            >
+              <i class="fa-regular fa-envelope" style="color: #c4fb6d"></i>
+              <a href="mailto:info@zekrayat.advertising.com" class="mb-0 text-decoration-none text-light">
+                info@zekrayat.advertising.com
+              </a>
+            </div>
+
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="d-flex align-items-center gap-3"
+            >
+              <i class="fa-solid fa-phone" style="color: #c4fb6d"></i>
+              <a
+                href="https://wa.me/971582527189"
+                target="_blank"
+                class="mb-0 text-decoration-none text-light"
+              >
+                +971 58 252 7189
+              </a>
+            </div>
+
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="d-flex align-items-center gap-3"
+            >
+              <i class="fa-solid fa-phone" style="color: #c4fb6d"></i>
+              <a
+                href="tel:+0405855043"
+                target="_blank"
+                class="mb-0 text-decoration-none text-light"
+              >
+                (04)5855043
+              </a>
+            </div>
+
+            <!-- <h6
+              data-aos="fade-up"
+              class="text-uppercase mt-4 mb-2 font-krona-one"
+            >
+              Career
+            </h6>
+            <p data-aos="fade-up" data-aos-delay="200">
+              See
+              <a href="#" class="text-secondary-color text-decoration-none"
+                >Open Positions</a
+              >.
+            </p> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Footer -->
+    <footer class="footer-section py-5">
+      <div class="container">
+        <!-- Row -->
+        <div class="row mb-5">
+          <!-- Col 1 30-->
+          <div class="col-lg-5 mb-5 mb-md-0 pe-lg-5">
+            <img
+              data-aos="fade-up"
+              src="./assets/CompanyImages/Logo/ZA_White.png" width="200"
+              class="mb-3"
+              alt=""
+            />
+            <p data-aos="fade-up" data-aos-delay="200" class="text-light my-3">
+              We help your brand stand out with innovative solutions.
+            </p>
+            <div
+              data-aos="fade-up"
+              data-aos-delay="300"
+              class="d-flex gap-3 mt-5"
+            >
+              <a href="https://www.facebook.com/people/Zekrayat-Advertising/61551244832706/"
+                target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-facebook" style="color: #c4fb6d"></i>
+              </a>
+
+              <a href="https://www.instagram.com/zekrayat_advertising/?igsh=ZHB5dWYwNjQ1N215#"
+                target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram" style="color: #c4fb6d"></i>
+              </a>
+
+              <a href="https://www.youtube.com/@zekrayatadvertising"
+                target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-youtube" style="color: #c4fb6d"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/company/zekrayat-advertising/"
+                target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin" style="color: #c4fb6d"></i>
+              </a>
+            </div>
+          </div>
+          <!-- Col 2 30-->
+          <div class="col-lg-5 mb-5 mb-md-0 pe-lg-5">
+            <h5
+              data-aos="fade-up"
+              class="text-uppercase mb-3 font-krona-one footer-text-h-c fw-light"
+            >
+              OFFICE
+            </h5>
+            <p
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="text-light mt-4 mb-3"
+            >
+              Al Rubaya Building-5th Street <br/>3rd floor 322 Dubai <br/>United Arab Emirates.
+            </p>
+            <p
+              data-aos="fade-up"
+              data-aos-delay="200"
+              class="text-light mt-5 mb-2"
+            >
+              <i class="fa-regular fa-envelope" style="color: #c4fb6d"></i>
+              <a href="mailto:info@zekrayat.advertising.com" class="mb-0 text-decoration-none text-light">
+                info@zekrayat.advertising.com
+              </a>
+            </p>
+            <p data-aos="fade-up" data-aos-delay="200" class="text-light">
+              <i class="fa-solid fa-phone" style="color: #c4fb6d"></i>
+              <a
+                href="https://wa.me/971582527189"
+                target="_blank"
+                class="mb-0 text-decoration-none text-light"
+              >
+                +971 58 252 7189
+              </a>
+            </p>
+          </div>
+          <!-- Col 3 20-->
+          <div class="col-lg-2 mb-5 mb-md-0">
+            <h5
+              data-aos="fade-up"
+              class="text-uppercase mb-3 font-krona-one footer-text-h-c fw-light"
+            >
+              MENU
+            </h5>
+            <ul class="list-unstyled mt-4">
+              <li data-aos="fade-up" data-aos-delay="200" class="mb-3">
+                <a href="index.html" class="text-light text-decoration-none">Home</a>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="200" class="mb-3">
+                <a href="services.html" class="text-light text-decoration-none">Services</a>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="300" class="mb-3">
+                <a href="about.html" class="text-light text-decoration-none">About Us</a>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="400" class="mb-3">
+                <a href="contact.html" class="text-light text-decoration-none">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- <hr class="my-4" />
+        <div
+          class="footer-bottom d-flex justify-content-between flex-column flex-md-row pt-2 pb-5"
+        >
+          <div data-aos="fade-up">
+            <span
+              >Powered by
+              <a href="https://sociolib.com" class="text-decoration-none"
+                ><span class="text-secondary-color">SocioLib.</span></a
+              ></span
+            >
+          </div>
+          <div data-aos="fade-up" data-aos-delay="200" class="mt-3 mt-lg-0">
+            <a
+              href="#"
+              class="text-secondary-color text-decoration-none me-2 mx-lg-2"
+              >Privacy Policy</a
+            >
+            <span>|</span>
+            <a href="#" class="text-secondary-color text-decoration-none mx-2"
+              >Our Terms</a
+            >
+          </div> -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="./dist/js/navbar.js"></script>
+    <script src="./dist/js/script.js"></script>
+  </body>
+</html>
